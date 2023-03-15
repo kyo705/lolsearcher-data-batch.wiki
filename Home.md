@@ -5,3 +5,7 @@
 ## 1. ERD
 
 [ERD 바로가기](https://github.com/kyo705/lolsearcher-data-batch/wiki/ERD#erd)
+
+## 2. Sequence Diagram
+
+[Sequence Diagram 바로가기](https://github.com/kyo705/lolsearcher-data-batch/wiki/Sequence-Diagram)
