@@ -2,9 +2,12 @@
 
 ## Champion 통계 관련 테이블
 
-![image](https://user-images.githubusercontent.com/89891704/224251584-b20865cf-7967-4695-b35c-139ceaf48111.png)
+![image](https://user-images.githubusercontent.com/89891704/225192275-db2f572e-989f-43c0-83b1-eee03e7ec76f.png)
 
- - **ChampionPositionStats** : 챔피언별 전체 통계 관련 데이터 테이블
+ - **ChampionBanStats** : 챔피언별 벤 통계 데이터 테이블
+
+
+ - **ChampionPositionStats** : 챔피언 포지션별 통계 데이터 테이블
 
 
  - **ChampionItemStats** : 챔피언별 선호하는 아이템 데이터 테이블
